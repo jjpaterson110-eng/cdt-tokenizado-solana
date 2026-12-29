@@ -29,10 +29,26 @@ Sobre los 10.000.000, el interés al vencimiento es 528.125,62. Token-2022 capit
 Los intentos que deben fallar se mandan a la cadena a propósito, para que el rechazo quede como prueba.
 
 <!-- EVIDENCIA:INICIO -->
-*Pendiente de la primera corrida en devnet.* Al ejecutar `npm run demo`, esta tabla se reemplaza automáticamente con los links a Solana Explorer, y [evidencia-devnet.md](evidencia-devnet.md) guarda el detalle completo.
+Corrida del 2026-12-29 · Mint del CDT: [`675dGoYchS1cEZtNQbpTdCyGcFiU9LEe42GnzK6YeHGt`](https://explorer.solana.com/address/675dGoYchS1cEZtNQbpTdCyGcFiU9LEe42GnzK6YeHGt?cluster=devnet)
+
+| Evento del ciclo de vida | Resultado | Transacción en devnet |
+|---|---|---|
+| 1. Emisión: mint Token-2022 con sus extensiones | Confirmada | [ver en Explorer](https://explorer.solana.com/tx/4441G98maQgauqyigVq6cH73873rW7yFqyibpPkTpXG423qksPPV32qEw7rMg1j13XqUwdGoHGipmKzNrXCBQz9Z?cluster=devnet) |
+| 2. KYC aprobado: thaw de la cuenta de Ana (nació congelada) | Confirmada | [ver en Explorer](https://explorer.solana.com/tx/4r5L3W465o6D97JmhCkFjnoyALz1EJkvypvZXf95VJRqK79wH6AGEmR5fTyYPXyjbfG8ucwrqHiJA4cY4NLVSaYU?cluster=devnet) |
+| 3. Suscripción: $ 10.000.000,00 nominales a Ana | Confirmada | [ver en Explorer](https://explorer.solana.com/tx/2mCKQQv7NPXv5nX92bXu6uPeZw2oUNRNzwB3DstD5uidfE2F3jWg5SNvyUDiuxdLjWF7C7b9CBrkecfsfuwABC7y?cluster=devnet) |
+| 3. Control: colocar a Carlos (sin KYC) | Rechazada (el control funcionó) | [ver en Explorer](https://explorer.solana.com/tx/3RjjXaeW8ZtMTHocWNWrtwNLqgCYzcXxzFwAwFuYoszKzhLsn1tHvqtZzPPorM5ERAvzNvf896eYbogFcKsYqaS9?cluster=devnet) |
+| 4. Mercado secundario: Ana -> Bruno $ 4.000.000,00 | Confirmada | [ver en Explorer](https://explorer.solana.com/tx/3gkT7Dn15yC9qiFawUyvBVowKNHUG7BLrbA4buQWREFtMWvsZt7c5K44ZLuvuUvagfCmMXj2EsoEemXaErAduixC?cluster=devnet) |
+| 4. Control: Ana -> Carlos (sin KYC) | Rechazada (el control funcionó) | [ver en Explorer](https://explorer.solana.com/tx/56i2AKRjesMPmiHrLFm3UiuWfh8Q8WwRXYkyGShgWhoaKjSWqYEj9GUjQiWNhn3o62SvnwMZE9nzBV5kJNsEuWzQ?cluster=devnet) |
+| 6. Embargo: freeze de la cuenta de Bruno | Confirmada | [ver en Explorer](https://explorer.solana.com/tx/4j2mZddS5bPCjHzR8CW4fGe3YTybyKwB8NJaKDLn8y4sPyNyQMkdEjrinnHg5sub8RmQUYASD6YZ2RhfKwZw5z3K?cluster=devnet) |
+| 6. Control: Bruno embargado intenta vender | Rechazada (el control funcionó) | [ver en Explorer](https://explorer.solana.com/tx/5a7Xj6GLTtP674oWpNUxFp5VMVdmGUVkvSH6kJ4C9iBbJ7BjYz17QKsgvyrMwUBggHfBqSc7jbpvan3K6EWF2zzo?cluster=devnet) |
+| 6. Orden judicial: el delegado permanente traslada el saldo de Bruno | Confirmada | [ver en Explorer](https://explorer.solana.com/tx/5Vw37XNVu3DmokFcdsCm8EozvhCiJUVmFbftAKiXDHnN6KuBJF9xuvuxwnQf8bZz3tFWabmjiDcYEckVJdBx1EmG?cluster=devnet) |
+| 7. Vencimiento: quema de $ 6.000.000,00 de inversionista-ana | Confirmada | [ver en Explorer](https://explorer.solana.com/tx/2gzXQryagHqf7o7AvpekTT4mGmkJp1D7RmKHhCicwRFRxU2G1Z1eq4prpJ1APaQazD4ZJ7qdNmE5JzwzDnP5azCT?cluster=devnet) |
+| 7. Vencimiento: quema de $ 4.000.000,00 de deposito-judicial | Confirmada | [ver en Explorer](https://explorer.solana.com/tx/2J11wFQLGYDp5Z36tnwNrgm9sYcpb8cjtdjAb85Hi2t6oYmoB5Yakseaj9gXzTXCq8cXAkrBBA9w1X4FKoWvtSaX?cluster=devnet) |
+
+Detalle completo (todas las firmas, saldos y cálculos): [evidencia-devnet.md](evidencia-devnet.md).
 <!-- EVIDENCIA:FIN -->
 
-El código y las pruebas de la matemática están listos, pero todavía no lo he corrido en devnet: el faucet automático está cerrado y hay que pedir el SOL de prueba a mano.
+Lo corrí completo el 29 de diciembre de 2026: los 7 pasos quedaron en la cadena y los 3 controles rechazaron lo que debían rechazar. El pago al vencimiento cuadró con el cálculo financiero: $10.528.125,62 sobre $10.000.000.
 
 ## Cómo correrlo
 
