@@ -1,0 +1,16 @@
+{
+  "name": "CDT Banco Ejemplo 180d",
+  "symbol": "CDTEJ",
+  "description": "Prototipo educativo de un Certificado de Depósito a Término tokenizado con extensiones Token-2022 de Solana. Emisor ficticio, solo devnet, sin valor ni oferta pública.",
+  "external_url": "https://github.com/jjpaterson110-eng/cdt-tokenizado-solana",
+  "attributes": [
+    { "trait_type": "Emisor", "value": "Banco Ejemplo S.A. (ficticio)" },
+    { "trait_type": "Tipo de título", "value": "CDT desmaterializado (prototipo)" },
+    { "trait_type": "ISIN", "value": "COFICTICIO01 (ficticio)" },
+    { "trait_type": "Tasa", "value": "11,00 % E.A." },
+    { "trait_type": "Plazo", "value": "180 días" },
+    { "trait_type": "Unidad", "value": "1 token = 1 COP de valor nominal" },
+    { "trait_type": "Pago", "value": "Capital e intereses al vencimiento" },
+    { "trait_type": "Red", "value": "Solana devnet" }
+  ]
+}

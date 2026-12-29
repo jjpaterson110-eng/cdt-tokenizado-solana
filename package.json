@@ -1,0 +1,29 @@
+{
+  "name": "cdt-tokenizado-solana",
+  "version": "1.0.0",
+  "description": "Prototipo: tokenización de un CDT con extensiones Token-2022 de Solana (solo devnet)",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Juan José Giraldo Aristizabal",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "setup": "node scripts/00-preparar-cuentas.js",
+    "emision": "node scripts/01-emision.js",
+    "kyc": "node scripts/02-vinculacion-kyc.js",
+    "suscripcion": "node scripts/03-suscripcion.js",
+    "secundario": "node scripts/04-mercado-secundario.js",
+    "intereses": "node scripts/05-causacion-intereses.js",
+    "embargo": "node scripts/06-embargo.js",
+    "vencimiento": "node scripts/07-vencimiento.js",
+    "demo": "node scripts/demo.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@solana/spl-token": "0.4.14",
+    "@solana/spl-token-metadata": "0.1.6",
+    "@solana/web3.js": "1.98.4"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "_nota": "Lista blanca SIMULADA. En producción esta decisión viene del sistema de vinculación/SARLAFT del emisor o del agente custodio, no de un archivo. Todas las personas son ficticias.",
+  "inversionistas": [
+    {
+      "rol": "inversionista-ana",
+      "nombre": "Ana Ejemplo (ficticia)",
+      "tipo": "Persona natural",
+      "kyc": "aprobado",
+      "fechaRevision": "2026-12-28",
+      "observacion": "Documento verificado, perfil de riesgo moderado"
+    },
+    {
+      "rol": "inversionista-bruno",
+      "nombre": "Bruno Ejemplo (ficticio)",
+      "tipo": "Persona natural",
+      "kyc": "aprobado",
+      "fechaRevision": "2026-12-28",
+      "observacion": "Documento verificado, perfil de riesgo moderado"
+    },
+    {
+      "rol": "inversionista-carlos",
+      "nombre": "Carlos Ejemplo (ficticio)",
+      "tipo": "Persona natural",
+      "kyc": "pendiente",
+      "fechaRevision": null,
+      "observacion": "Falta soporte de origen de fondos"
+    },
+    {
+      "rol": "deposito-judicial",
+      "nombre": "Cuenta de depósitos judiciales (ficticia)",
+      "tipo": "Entidad",
+      "kyc": "aprobado",
+      "fechaRevision": "2026-12-28",
+      "observacion": "Cuenta institucional destinataria de órdenes de embargo"
+    }
+  ]
+}

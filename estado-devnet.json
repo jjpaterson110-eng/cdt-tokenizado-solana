@@ -1,0 +1,12 @@
+{
+  "red": "devnet",
+  "cuentas": {
+    "emisor": "9U9u95HmLzW13urQ2ebxZQfWiuZmQAVaaFSy7d5Q38Av",
+    "agente-cumplimiento": "FHYQUb1qFhhpukVx5rdmtZiRorCD8gGzowd8tUnYB74P",
+    "inversionista-ana": "BG1d1yN1pWCRooh4w9J7gEJvcwCevFzymkjari9B8bvz",
+    "inversionista-bruno": "CMpuT8uM7yNiVx8PPw5wxFNqbbpYi2boZWfkoStq3rZF",
+    "inversionista-carlos": "42XAdPSB6jaaDtt8JGFJ7DPBz2S3y7uF8CLuzBR2d47q",
+    "deposito-judicial": "DZZcYBukCnXBPU3Aib5HSxS4byJsap78LkKcWEL2BeNT"
+  },
+  "pasos": {}
+}
